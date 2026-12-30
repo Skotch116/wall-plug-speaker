@@ -21,7 +21,7 @@ The speaker works without the radar, and it doesn't need the Home.io app. It sho
 
 ## Read this first
 
-- **It hangs on a mains charger.** Use a charger from a brand you trust with a real safety mark (UL or ETL in the US). Don't open it or change it.
+- **It hangs on a wall charger, and that charger is the only part that touches wall power.** The one I used has CE, FCC and PSE (Japan) marks printed on it. It has no UL or ETL mark, which is the one to look for in the US. If you find a UL or ETL listed charger the same size, use that. Don't open the charger or change it.
 - **This is a hobby project.** The finished speaker has had no safety or radio testing. You build it and use it at your own risk.
 - **Unplug it** before you open the case, and don't leave the first long test alone.
 - **The software isn't made, approved or certified by Apple.** It is based on a community project that worked out how AirPlay behaves. An Apple update could break it.
