@@ -1,6 +1,6 @@
 # Build your own wall-plug speaker
 
-A small Wi-Fi speaker that hangs on its own wall charger. The case is 3D printed, the parts cost about $35, and there is a spot inside for a radar that can tell where people are in the room.
+A small Wi-Fi speaker that hangs on its own wall charger. The case is 3D printed, the parts cost about $39 ($30 without the radar), and there is a spot inside for a radar that can tell where people are in the room.
 
 I built three prototypes, and I'm giving away the print files, the parts list, the wiring and the music software.
 
@@ -36,7 +36,7 @@ Prices are what I paid per speaker in December 2026, from multi-packs, before ta
 | Amplifier and speaker | NS4168 I2S amplifier with a small boxed speaker (body about 29 x 32 mm). I used the NULLLAB 2-pack. | $9.50 |
 | Radar (optional) | HLK-LD2450, 15 x 44 mm, with its cable | $8.25 |
 | Charger | Flat USB-C charger, **3 x 1.75 x 0.6 inches**. The case is shaped for this one: [Costyle 50W slim flat charger, USB-A and USB-C, folding plug](https://a.co/d/0csHA1um). | $6.67 |
-| Cord | Short USB-C to USB-C. The plastic grip on each plug must be **21 mm (7/8 inch) or shorter**. | $1.80 |
+| Cord | [Short right-angle USB-C to USB-C cord, 4 inch, 2-pack](https://a.co/d/08G6t3dY). If you use a straight one, the plastic grip on each plug must be **21 mm (7/8 inch) or shorter**. | $5.00 |
 | Wires | Female-to-female jumper wires | $0.57 |
 | Plastic | PLA or PETG. PETG stands up to heat better. | about $1 |
 | Speaker cloth | Any thin speaker cloth | about $1 |
