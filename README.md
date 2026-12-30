@@ -34,14 +34,14 @@ Prices are what I paid per speaker in December 2026, from multi-packs, before ta
 |---|---|---|
 | ESP32 board | ESP32-S3 **N16R8** (16 MB flash, 8 MB PSRAM), 44 pins, two USB-C sockets, pins already soldered. About 57 x 28 mm. I used the [Hosyond 3-pack](https://a.co/d/099MVOF8). | $6.66 |
 | Amplifier and speaker | NS4168 I2S amplifier with a small boxed speaker (body about 29 x 32 mm). I used the [NULLLAB 2-pack](https://a.co/d/07Spc4kH), which comes with its own cables. | $9.50 |
-| Radar (optional) | HLK-LD2450, 15 x 44 mm, with its cable | $8.25 |
+| Radar (optional) | HLK-LD2450 with its black pins already on, 15 x 44 mm. I used this [4-pack](https://a.co/d/0hfzG4EN). | $8.25 |
 | Charger | Flat USB-C charger, **3 x 1.75 x 0.6 inches**. The case is shaped for this one: [Costyle 50W slim flat charger, USB-A and USB-C, folding plug](https://a.co/d/0csHA1um). | $6.67 |
 | Cord | [Short right-angle USB-C to USB-C cord, 4 inch, 2-pack](https://a.co/d/08G6t3dY). If you use a straight one, the plastic grip on each plug must be **21 mm (7/8 inch) or shorter**. | $5.00 |
 | Wires | [Female-to-female jumper wires, 4 inch (10 cm), 40-pack](https://a.co/d/0iTE2toX) | $0.57 |
 | Plastic | PLA or PETG. PETG stands up to heat better. | about $1 |
 | Speaker cloth | Any thin speaker cloth | about $1 |
 
-You also need 1/4 inch double-sided tape, a little thin foam tape (about 1/16 inch) and a soldering iron for one small joint.
+You also need 1/4 inch double-sided tape, a little thin foam tape (about 1/16 inch) and a soldering iron for one small joint (two with the radar).
 
 ## Print
 
@@ -77,7 +77,7 @@ Do this with the board unplugged.
 
 The speaker plugs into the white socket at the other end of the amplifier. Go by the letters printed on the amplifier, in case your wire colors differ.
 
-**3. Connect the radar, if you have one.** The music software ignores it, so you can also leave it for later.
+**3. Connect the radar, if you have one.** The music software ignores it, so you can also leave it for later. Push jumper wires onto its black pins and go by the letters printed next to them.
 
 | Radar | ESP32 |
 |---|---|
@@ -85,6 +85,8 @@ The speaker plugs into the white socket at the other end of the amplifier. Go by
 | GND | GND |
 | TX | 18 |
 | RX | 17 |
+
+The board has only one 5Vin pin, so the amplifier and the radar share it. Join the radar's 5V wire to the amplifier's red wire, solder the joint and cover it with heat-shrink or electrical tape.
 
 Once the solder joint is made, power the board only through USB.
 
