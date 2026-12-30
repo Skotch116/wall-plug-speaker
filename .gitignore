@@ -1,0 +1,5 @@
+.DS_Store
+._*
+firmware/.pio/
+firmware/managed_components/
+firmware/sdkconfig.esp32*

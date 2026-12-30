@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Install the speaker software</title>
+<script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+<style>body{font:17px/1.5 system-ui,sans-serif;max-width:36em;margin:3em auto;padding:0 1.2em;color:#1d2a33;background:#f6f5f2}h1{line-height:1.2}button{font:inherit;font-weight:600;padding:.7em 1.6em;border:0;border-radius:2em;background:#2c4250;color:#fff;cursor:pointer}small{color:#55646e}</style>
+</head><body>
+<h1>Install the speaker software</h1>
+<p>For an ESP32-S3 <b>N16R8</b> board. Use Chrome or Edge on a computer.</p>
+<ol><li>Plug the board in with its USB-C socket marked <b>COM</b>.</li><li>Press Install and pick the board.</li><li>When it's done, join the Wi-Fi network <b>ESP32-AirPlay-Setup</b> on your phone to finish.</li></ol>
+<esp-web-install-button manifest="manifest.json"><button slot="activate">Install</button>
+<p slot="unsupported">This browser can't do it. Open this page in Chrome or Edge on a computer.</p>
+<p slot="not-allowed">This page has to be opened over https.</p></esp-web-install-button>
+<p><small>This erases the board's saved name and Wi-Fi. Board not in the list? Hold BOOT, tap RST, let go of BOOT, then try again.</small></p>
+<p><small>The software is GPL-3.0. Its source is in the <a href="https://github.com/Skotch116/wall-plug-speaker/tree/main/firmware">firmware folder</a>. Not made or approved by Apple.</small></p>
+</body></html>
