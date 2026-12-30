@@ -37,7 +37,7 @@ Prices are what I paid per speaker in December 2026, from multi-packs, before ta
 | Radar (optional) | HLK-LD2450, 15 x 44 mm, with its cable | $8.25 |
 | Charger | Flat USB-C charger, **3 x 1.75 x 0.6 inches**. The case is shaped for this one: [Costyle 50W slim flat charger, USB-A and USB-C, folding plug](https://a.co/d/0csHA1um). | $6.67 |
 | Cord | [Short right-angle USB-C to USB-C cord, 4 inch, 2-pack](https://a.co/d/08G6t3dY). If you use a straight one, the plastic grip on each plug must be **21 mm (7/8 inch) or shorter**. | $5.00 |
-| Wires | Female-to-female jumper wires | $0.57 |
+| Wires | [Female-to-female jumper wires, 4 inch (10 cm), 40-pack](https://a.co/d/0iTE2toX) | $0.57 |
 | Plastic | PLA or PETG. PETG stands up to heat better. | about $1 |
 | Speaker cloth | Any thin speaker cloth | about $1 |
 
