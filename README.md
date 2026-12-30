@@ -33,7 +33,7 @@ Prices are what I paid per speaker in December 2026, from multi-packs, before ta
 | Part | What to look for | Each |
 |---|---|---|
 | ESP32 board | ESP32-S3 **N16R8** (16 MB flash, 8 MB PSRAM), 44 pins, two USB-C sockets, pins already soldered. About 57 x 28 mm. I used the [Hosyond 3-pack](https://a.co/d/099MVOF8). | $6.66 |
-| Amplifier and speaker | NS4168 I2S amplifier with a small boxed speaker (body about 29 x 32 mm). I used the NULLLAB 2-pack. | $9.50 |
+| Amplifier and speaker | NS4168 I2S amplifier with a small boxed speaker (body about 29 x 32 mm). I used the [NULLLAB 2-pack](https://a.co/d/07Spc4kH), which comes with its own cables. | $9.50 |
 | Radar (optional) | HLK-LD2450, 15 x 44 mm, with its cable | $8.25 |
 | Charger | Flat USB-C charger, **3 x 1.75 x 0.6 inches**. The case is shaped for this one: [Costyle 50W slim flat charger, USB-A and USB-C, folding plug](https://a.co/d/0csHA1um). | $6.67 |
 | Cord | [Short right-angle USB-C to USB-C cord, 4 inch, 2-pack](https://a.co/d/08G6t3dY). If you use a straight one, the plastic grip on each plug must be **21 mm (7/8 inch) or shorter**. | $5.00 |
@@ -67,13 +67,15 @@ Do this with the board unplugged.
 
 **2. Connect the amplifier.**
 
-| Amplifier | ESP32 |
-|---|---|
-| V | 5Vin |
-| G | GND |
-| BCL | 11 |
-| DIN | 12 |
-| LRC | 13 |
+| Amplifier | Wire | ESP32 |
+|---|---|---|
+| V | Red | 5Vin |
+| G | Black | GND |
+| BCL | Blue | 11 |
+| DIN | Yellow | 12 |
+| LRC | Green | 13 |
+
+The speaker plugs into the white socket at the other end of the amplifier. Go by the letters printed on the amplifier, in case your wire colors differ.
 
 **3. Connect the radar, if you have one.** The music software ignores it, so you can also leave it for later.
 
