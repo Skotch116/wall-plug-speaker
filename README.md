@@ -32,7 +32,7 @@ Prices are what I paid per speaker in December 2026, from multi-packs, before ta
 
 | Part | What to look for | Each |
 |---|---|---|
-| ESP32 board | ESP32-S3 **N16R8** (16 MB flash, 8 MB PSRAM), 44 pins, two USB-C sockets, pins already soldered. About 57 x 28 mm. I used Hosyond. | $6.66 |
+| ESP32 board | ESP32-S3 **N16R8** (16 MB flash, 8 MB PSRAM), 44 pins, two USB-C sockets, pins already soldered. About 57 x 28 mm. I used the [Hosyond 3-pack](https://a.co/d/099MVOF8). | $6.66 |
 | Amplifier and speaker | NS4168 I2S amplifier with a small boxed speaker (body about 29 x 32 mm). I used the NULLLAB 2-pack. | $9.50 |
 | Radar (optional) | HLK-LD2450, 15 x 44 mm, with its cable | $8.25 |
 | Charger | Flat USB-C charger, **3 x 1.75 x 0.6 inches**. The case is shaped for this one: [Costyle 50W slim flat charger, USB-A and USB-C, folding plug](https://a.co/d/0csHA1um). | $6.67 |
@@ -63,7 +63,7 @@ Two optional parts, a [tray](print-files/optional-fabric-jig-tray.stl) and a [pr
 
 Do this with the board unplugged.
 
-**1. Solder the IN-OUT pads.** On the back of my board there is a pair of pads marked IN-OUT. Join them with a small blob of solder. Without it the 5Vin pin gives no power and the amplifier stays silent.
+**1. Solder the IN-OUT pads.** They are two small pads marked IN-OUT on the chip side of the board, next to pins 11 and 12. Join them with a small blob of solder. Without it the 5Vin pin gives no power and the amplifier stays silent.
 
 **2. Connect the amplifier.**
 
