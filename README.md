@@ -39,7 +39,7 @@ Prices are what I paid per speaker in December 2026, from multi-packs, before ta
 | Cord | [Short right-angle USB-C to USB-C cord, 4 inch, 2-pack](https://a.co/d/08G6t3dY). If you use a straight one, the plastic grip on each plug must be **21 mm (7/8 inch) or shorter**. | $5.00 |
 | Wires | [Female-to-female jumper wires, 4 inch (10 cm), 40-pack](https://a.co/d/0iTE2toX) | $0.57 |
 | Plastic | PLA or PETG. PETG stands up to heat better. | about $1 |
-| Speaker cloth | Any thin speaker cloth | about $1 |
+| Speaker cloth | [Speaker grill cloth, 67 x 20 inches](https://a.co/d/03cUPZbe). I used white. One speaker needs a piece about 5 x 4 inches, so this is enough for dozens. | about $1 |
 
 You also need 1/4 inch double-sided tape, a little thin foam tape (about 1/16 inch) and a soldering iron for one small joint (two with the radar).
 
