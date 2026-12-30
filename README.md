@@ -41,21 +41,29 @@ Prices are what I paid per speaker in December 2026, from multi-packs, before ta
 | Plastic | PLA or PETG. PETG stands up to heat better. | about $1 |
 | Speaker cloth | [Speaker grill cloth, 67 x 20 inches](https://a.co/d/03cUPZbe). I used white. One speaker needs a piece about 5 x 4 inches, so this is enough for dozens. | about $1 |
 
-You also need 1/4 inch double-sided tape, a little thin foam tape (about 1/16 inch) and a soldering iron for one small joint (two with the radar).
+You also need 1/4 inch double-sided tape, some thin foam tape (about 1/16 inch, only for the board-in-front version) and a soldering iron for one small joint (two with the radar).
 
 ## Print
 
-Print one of each. All parts fit a 150 mm bed.
+The case comes in two versions. They look the same from the outside. Pick one and print its three files. **Don't mix files from the two folders**, because the radar window is in a different place.
 
-| File | Part |
-|---|---|
-| [1-back-cover.stl](print-files/1-back-cover.stl) | Holds the charger. The back is closed, with one small opening for the prongs. |
-| [2-shell.stl](print-files/2-shell.stl) | The case. Print it front side down. |
-| [3-fabric-frame.stl](print-files/3-fabric-frame.stl) | The cloth wraps around it |
+| | Board in the back | Board in the front |
+|---|---|---|
+| Files | [board-in-back](print-files/board-in-back) | [board-in-front](print-files/board-in-front) |
+| Where the ESP32 sits | On the back cover, above the charger | In the shell, with everything else |
+| Tried? | **Yes, this is how I built mine** | Checked on the computer only |
+
+Each folder has:
+
+1. `1-back-cover.stl`, which holds the charger. The back is closed, with one small opening for the prongs.
+2. `2-shell.stl`, the case
+3. `3-fabric-frame.stl`, which the cloth wraps around
+
+I used PLA with 4 walls and 0.2 mm layers. The files are already turned the right way, and they fit a 150 mm bed. Let the back cover cool before you take it off, since the sheet behind the charger is only 0.6 mm thick.
 
 **Print the back cover first.** Check that your charger drops into its frame and that the prongs line up with the opening. The frame was sized from pictures of the charger, so do this before you print the rest.
 
-Two optional parts, a [tray](print-files/optional-fabric-jig-tray.stl) and a [press](print-files/optional-fabric-jig-press.stl), help you stretch the cloth evenly. The press is also the pattern for cutting it.
+Two optional parts, a [tray](print-files/optional-fabric-jig/tray.stl) and a [press](print-files/optional-fabric-jig/press.stl), help you stretch the cloth evenly. They fit both versions. The press is also the pattern for cutting it.
 
 ![Fabric jig](images/fabric-jig.png)
 
@@ -113,18 +121,36 @@ The speaker also has its own web page, at its address on your network. Later upd
 
 ## Put it together
 
+### Board in the back
+
 ![Inside the shell](images/inside-shell.png)
 
 1. Lay the shell face down. Drop in the speaker and the amplifier.
 2. If you have the radar, snap it in behind the tall window, black pins toward the logo.
-3. Put a piece of foam tape on each of the two flat pads by the logo. Press the board onto them with its pins facing you and its USB sockets toward the wide empty side.
-4. Push the wires on, and plug the cord into the board's socket marked **USB**, not COM.
-5. Plug the other end of the cord into the charger. Set the charger in the back cover with its prongs through the opening.
-6. Press the case closed until it clicks. To open it again, lift the shell at the clips with a flat screwdriver.
-7. Plug it in and play something before you put the cloth on.
-8. Wrap the cloth around the frame, hold it with double-sided tape, and tape the frame to the front.
+3. Lay the back cover next to the shell, open like a book. Set the charger in it with its prongs through the opening.
+4. Set the board in its place above the charger, pins facing you and USB sockets toward the wide empty side.
 
 ![Inside the back cover](images/inside-cover.png)
+
+5. Plug the cord into the charger and into the board's socket marked **USB**, not COM.
+6. Push the amplifier and radar wires onto the board while both halves are open.
+7. Fold the case closed and press until it clicks. Two posts in the shell hold the board down. If it won't close, look for a trapped wire. Don't force it.
+
+### Board in the front
+
+![Inside the shell, board in the front](images/front-option-inside-shell.png)
+
+1. Put in the speaker, the amplifier and the radar as above.
+2. Put a piece of foam tape on each of the two flat pads by the logo. Press the board onto them with its pins facing you and its USB sockets toward the wide empty side.
+3. Push the wires on, and plug the cord into the socket marked **USB**, not COM. It passes above the radar.
+4. Plug the other end into the charger, set the charger in the back cover with its prongs through the opening, and press the case closed.
+
+### Finish
+
+1. Plug it in and play something before you put the cloth on.
+2. Wrap the cloth around the frame, hold it with double-sided tape, and tape the frame to the front. Keep tape off the speaker hole and the radar window.
+
+To open the case again, unplug it and lift the shell at the clips with a flat screwdriver.
 
 The case is made for outlets that are mounted **sideways**, like the ones in my house. In an upright outlet the speaker hangs on its side. That's fine for music, but a radar would be pointing the wrong way.
 
