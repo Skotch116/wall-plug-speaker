@@ -45,13 +45,12 @@ You also need 1/4 inch double-sided tape, some thin foam tape (about 1/16 inch, 
 
 ## Print
 
-The case comes in two versions. They look the same from the outside. Pick one and print its three files. **Don't mix files from the two folders**, because the radar window is in a different place.
+The case comes in two versions. They look the same from the outside. I built mine with the board in the back. Pick one and print its three files. **Don't mix files from the two folders**, because the radar window is in a different place.
 
 | | Board in the back | Board in the front |
 |---|---|---|
 | Files | [board-in-back](print-files/board-in-back) | [board-in-front](print-files/board-in-front) |
 | Where the ESP32 sits | On the back cover, above the charger | In the shell, with everything else |
-| Tried? | **Yes, this is how I built mine** | Checked on the computer only |
 
 Each folder has:
 
