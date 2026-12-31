@@ -176,5 +176,8 @@ pio run -e esp32s3 -t buildfs
 ## Licenses and credit
 
 - **Music software** (`firmware/`): GPL-3.0-or-later, a changed version of [airplay-esp32](https://github.com/rbouteiller/airplay-esp32) by Rémi Bouteiller and contributors. They did the hard part. The changes are listed in [firmware/HIO-CHANGES.md](firmware/HIO-CHANGES.md).
+- **airplay-esp32 itself credits** [Shairport Sync](https://github.com/mikebrady/shairport-sync) by Mike Brady and contributors, and [airplay2-receiver](https://github.com/openairplay/airplay2-receiver) by the openairplay project, whose work on AirPlay it learned from.
+- **Other open-source parts inside**: ESP-IDF and the audio decoders by Espressif, libsodium, cJSON, Mbed TLS, FreeRTOS, lwIP, David Bryant's audio resampler and more. The [full list with every license](install/THIRD-PARTY-LICENSES.txt) covers the ready-to-install files, and [firmware/THIRD-PARTY-NOTICES.md](firmware/THIRD-PARTY-NOTICES.md) covers the source.
+- **The install page** uses [ESP Web Tools](https://esphome.github.io/esp-web-tools/) by the ESPHome project.
 - **Print files, pictures and this guide**: [CC BY-NC-SA 4.0](LICENSE-PRINT-FILES.md), so free for non-commercial use, with credit.
 - AirPlay, HomePod, iPhone, iPad and Mac are trademarks of Apple Inc. This project has no connection to Apple.

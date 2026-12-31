@@ -7,4 +7,5 @@ This is [airplay-esp32](https://github.com/rbouteiller/airplay-esp32) at commit 
 - **Loudness:** an optional boost with a limiter for small speakers (`main/audio/loudness.c`).
 - **Tuning page:** the software equalizer is on by default for the ESP32-S3 build.
 - **System info** also shows the board, the software number and whether an update is on trial.
+- **License list:** cJSON and the W5500 driver were added to `THIRD-PARTY-NOTICES.md`.
 - The project's GitHub Actions files are left out.

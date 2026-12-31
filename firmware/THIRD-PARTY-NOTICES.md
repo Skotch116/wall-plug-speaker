@@ -31,6 +31,8 @@ firmware binaries published in GitHub releases.
 | `espressif/esp_audio_codec` (ALAC and AAC decoders, precompiled) | Espressif Modified MIT | **No** — see below |
 | `espressif/mdns` | Apache-2.0 | Yes |
 | `espressif/libsodium` | ISC | Yes |
+| `espressif/cjson` (cJSON by Dave Gamble) | MIT | Yes |
+| `espressif/w5500` and `wiznet_common` | Apache-2.0 | Yes |
 | `espressif/tinyusb` | MIT | Yes |
 | `espressif/usb_device_uac` | Apache-2.0 | Yes |
 | `espressif/led_strip` | Apache-2.0 | Yes |
